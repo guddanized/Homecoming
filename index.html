@@ -169,9 +169,9 @@ body{background:radial-gradient(ellipse at 12% 0%,#f7e9e8 0,transparent 38%),lin
       <div class="welcome-text">
         <p class="eyebrow">YOUR CAMPUS. YOUR ROUTINE.</p>
         <h1 id="pageHeading">Class <span>Timetable</span></h1>
-        <p id="pageSubtitle">Monday — Friday · BCA Semester 1</p>
+        <p id="pageSubtitle">Monday — Friday · BCA–1(D) · G4 (MB) · 2nd Floor</p>
       </div>
-      <span class="badge" id="pageBadge">BCA · SEM 1</span>
+      <span class="badge" id="pageBadge">BCA–1(D)</span>
       <div class="welcome-watermark">NSU</div>
     </section>
 
@@ -216,7 +216,7 @@ body{background:radial-gradient(ellipse at 12% 0%,#f7e9e8 0,transparent 38%),lin
 
     <footer class="foot">
       <span id="footerLeft">CLASS SCHEDULE</span>
-      <span><span class="footer-dot">●</span> <span id="footerRight">BCA · SEM 1</span></span>
+      <span><span class="footer-dot">●</span> <span id="footerRight">BCA–1(D)</span></span>
     </footer>
   </main>
   <script>
@@ -224,11 +224,11 @@ body{background:radial-gradient(ellipse at 12% 0%,#f7e9e8 0,transparent 38%),lin
   'use strict';
 
   const CLASS_TIMETABLE = {
-    Mon:[['1','12:05 – 1:00 PM','Mathematics','Ashish Sir','math','MATH'],['R','1:00 – 1:35 PM','Recess','','recess','BREAK'],['2','1:35 – 2:30 PM','C / Programming','Roshan Sir','cprog','C'],['3','2:35 – 3:30 PM','LAB','Shubham Sir','lab','LAB'],['4','3:35 – 4:30 PM','EVS','Mandira Ma’am','evs','EVS']],
-    Tue:[['1','12:05 – 1:00 PM','Mathematics','Ashish Sir','math','MATH'],['R','1:00 – 1:35 PM','Recess','','recess','BREAK'],['2','1:35 – 2:30 PM','CA','Prerna Ma’am','ca','CA'],['3','2:35 – 3:30 PM','IKS','Vijeta Ma’am','iks','IKS'],['4','3:35 – 4:30 PM','CA','Prerna Ma’am','ca','CA']],
-    Wed:[['1','12:05 – 1:00 PM','C / Programming','Roshan Sir','cprog','C'],['R','1:00 – 1:35 PM','Recess','','recess','BREAK'],['2','1:35 – 2:30 PM','Mathematics','Ashish Sir','math','MATH'],['3','2:35 – 3:30 PM','IKS','Vijeta Ma’am','iks','IKS'],['4','3:35 – 4:30 PM','EVS','Mandira Ma’am','evs','EVS']],
-    Thu:[['1','12:05 – 1:00 PM','LAB / NF7','','lab','LAB'],['R','1:00 – 1:35 PM','Recess','','recess','BREAK'],['2','1:35 – 2:30 PM','C / Programming','Roshan Sir','cprog','C'],['3','2:35 – 3:30 PM','CA','Prerna Ma’am','ca','CA'],['4','3:35 – 4:30 PM','GE','Keshav Sir','ge','GE']],
-    Fri:[['1','12:05 – 1:00 PM','SNK Language','Poonam Ma’am','snk','SNK'],['R','1:00 – 1:35 PM','Recess','','recess','BREAK'],['2','1:35 – 2:30 PM','CA','Prerna Ma’am','ca','CA'],['3','2:35 – 3:30 PM','C / Programming','Roshan Sir','cprog','C'],['4','3:35 – 4:30 PM','GE','Keshav Sir','ge','GE']]
+    Mon:[['1','12:05 – 1:00 PM','Mathematics','Ashish Sir','math','MATH'],['2','1:05 – 2:00 PM','C / Programming','Roshan Sir','cprog','C'],['R','2:00 – 2:40 PM','Recess','','recess','BREAK'],['3','2:40 – 3:30 PM','LAB','Shubham Sir','lab','LAB'],['4','3:35 – 4:30 PM','EVS','Mandira Ma’am','evs','EVS']],
+    Tue:[['1','12:05 – 1:00 PM','Mathematics','Ashish Sir','math','MATH'],['2','1:05 – 2:00 PM','CA','Prerna Ma’am','ca','CA'],['R','2:00 – 2:40 PM','Recess','','recess','BREAK'],['3','2:40 – 3:30 PM','IKS','Vijeta Ma’am','iks','IKS'],['4','3:35 – 4:30 PM','CA','Prerna Ma’am','ca','CA']],
+    Wed:[['1','12:05 – 1:00 PM','C / Programming','Roshan Sir','cprog','C'],['2','1:05 – 2:00 PM','Mathematics','Ashish Sir','math','MATH'],['R','2:00 – 2:40 PM','Recess','','recess','BREAK'],['3','2:40 – 3:30 PM','IKS','Vijeta Ma’am','iks','IKS'],['4','3:35 – 4:30 PM','EVS','Mandira Ma’am','evs','EVS']],
+    Thu:[['1','12:05 – 1:00 PM','LAB','','lab','LAB'],['2','1:05 – 2:00 PM','C / Programming','Roshan Sir','cprog','C'],['R','2:00 – 2:40 PM','Recess','','recess','BREAK'],['3','2:40 – 3:30 PM','CA','Prerna Ma’am','ca','CA'],['4','3:35 – 4:30 PM','GE','Keshav Sir','ge','GE']],
+    Fri:[['1','12:05 – 1:00 PM','SNK Language','Poonam Ma’am','snk','SNK'],['2','1:05 – 2:00 PM','CA','Prerna Ma’am','ca','CA'],['R','2:00 – 2:40 PM','Recess','','recess','BREAK'],['3','2:40 – 3:30 PM','C / Programming','Roshan Sir','cprog','C'],['4','3:35 – 4:30 PM','GE','Keshav Sir','ge','GE']]
   };
 
   // Menu transcribed from the uploaded hostel food-routine photograph.
@@ -299,13 +299,13 @@ body{background:radial-gradient(ellipse at 12% 0%,#f7e9e8 0,transparent 38%),lin
     const rows=CLASS_TIMETABLE[day]||[];
     $('dayCount').textContent=rows.filter(r=>r[4]!=='recess').length;
     $('countLabel').textContent='classes';
-    $('footerLeft').textContent='PERIODS · 55 MIN';
-    $('footerRight').textContent='RECESS · 35 MIN';
+    $('footerLeft').textContent='PERIODS · 50–55 MIN';
+    $('footerRight').textContent='RECESS · 40 MIN';
     if(!rows.length){schedule.innerHTML='<div class="empty">No class timetable available for this day.</div>';return;}
     schedule.innerHTML=rows.map((r,i)=>{
       const [period,time,subject,teacher,type,abbr]=r;
       const recess=type==='recess';
-      return `<article class="period ${recess?'':'p-'+type}" style="animation-delay:${i*.04}s">
+      return `<article class="period ${'p-'+type}" style="animation-delay:${i*.04}s">
         <div class="slot"><span class="pnum">${period}</span><span class="ptime">${time}</span></div>
         <div class="body"><div class="subj"><span>${subject}</span><span class="tag">${abbr}</span></div>
         ${teacher?`<div class="detail">${teacher}</div>`:''}</div></article>`;
@@ -346,8 +346,8 @@ body{background:radial-gradient(ellipse at 12% 0%,#f7e9e8 0,transparent 38%),lin
     });
     if(view==='class'){
       $('pageHeading').innerHTML='Class <span>Timetable</span>';
-      $('pageSubtitle').textContent='Monday — Friday · BCA Semester 1';
-      $('pageBadge').textContent='BCA · SEM 1';
+      $('pageSubtitle').textContent='Monday — Friday · BCA–1(D) · G4 (MB) · 2nd Floor';
+      $('pageBadge').textContent='BCA–1(D)';
       document.querySelectorAll('.day-tile').forEach(b=>b.hidden=!CLASS_TIMETABLE[b.dataset.day]);
       if(!CLASS_TIMETABLE[activeDay])setDay('Mon');else render();
     }else{
